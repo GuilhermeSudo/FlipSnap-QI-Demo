@@ -28,4 +28,4 @@ Como o projeto está concentrado em um único arquivo HTML sem dependências ext
 
 1. Clone ou baixe este repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+https://github.com/seu-usuario/seu-repositorio.git)](https://github.com/GuilhermeSudo/FlipSnap-QI-Demo
